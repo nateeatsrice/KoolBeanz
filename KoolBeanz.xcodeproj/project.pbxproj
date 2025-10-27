@@ -11,6 +11,16 @@
 		B2E22CF32EAC25FE00F4116B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2E22CF22EAC25FE00F4116B /* ContentView.swift */; };
 		B2E22CF52EAC260400F4116B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B2E22CF42EAC260400F4116B /* Assets.xcassets */; };
 		B2E22CF82EAC260400F4116B /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B2E22CF72EAC260400F4116B /* Preview Assets.xcassets */; };
+		B2E22D082EAC280400F4116B /* Menu.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2E22CFF2EAC280300F4116B /* Menu.swift */; };
+		B2E22D092EAC280400F4116B /* History.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2E22D002EAC280300F4116B /* History.swift */; };
+		B2E22D0A2EAC280400F4116B /* Serving.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2E22D012EAC280300F4116B /* Serving.swift */; };
+		B2E22D0B2EAC280400F4116B /* Drink.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2E22D022EAC280300F4116B /* Drink.swift */; };
+		B2E22D0C2EAC280400F4116B /* menu.json in Resources */ = {isa = PBXBuildFile; fileRef = B2E22D032EAC280300F4116B /* menu.json */; };
+		B2E22D0E2EAC280400F4116B /* CustomizeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2E22D052EAC280400F4116B /* CustomizeView.swift */; };
+		B2E22D0F2EAC280400F4116B /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2E22D062EAC280400F4116B /* MenuView.swift */; };
+		B2E22D122EAC285100F4116B /* FileManager-DocumentsDirectory.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2E22D102EAC285000F4116B /* FileManager-DocumentsDirectory.swift */; };
+		B2E22D132EAC285100F4116B /* MenuSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2E22D112EAC285100F4116B /* MenuSection.swift */; };
+		B2E22D152EB0088600F4116B /* ConfigurationOption.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2E22D142EB0088500F4116B /* ConfigurationOption.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +29,16 @@
 		B2E22CF22EAC25FE00F4116B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		B2E22CF42EAC260400F4116B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		B2E22CF72EAC260400F4116B /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		B2E22CFF2EAC280300F4116B /* Menu.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Menu.swift; sourceTree = "<group>"; };
+		B2E22D002EAC280300F4116B /* History.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = History.swift; sourceTree = "<group>"; };
+		B2E22D012EAC280300F4116B /* Serving.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Serving.swift; sourceTree = "<group>"; };
+		B2E22D022EAC280300F4116B /* Drink.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Drink.swift; sourceTree = "<group>"; };
+		B2E22D032EAC280300F4116B /* menu.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = menu.json; sourceTree = "<group>"; };
+		B2E22D052EAC280400F4116B /* CustomizeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CustomizeView.swift; sourceTree = "<group>"; };
+		B2E22D062EAC280400F4116B /* MenuView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
+		B2E22D102EAC285000F4116B /* FileManager-DocumentsDirectory.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "FileManager-DocumentsDirectory.swift"; sourceTree = "<group>"; };
+		B2E22D112EAC285100F4116B /* MenuSection.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MenuSection.swift; sourceTree = "<group>"; };
+		B2E22D142EB0088500F4116B /* ConfigurationOption.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ConfigurationOption.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -53,7 +73,17 @@
 			children = (
 				B2E22CF02EAC25FE00F4116B /* KoolBeanzApp.swift */,
 				B2E22CF22EAC25FE00F4116B /* ContentView.swift */,
+				B2E22D052EAC280400F4116B /* CustomizeView.swift */,
+				B2E22D062EAC280400F4116B /* MenuView.swift */,
 				B2E22CF42EAC260400F4116B /* Assets.xcassets */,
+				B2E22D022EAC280300F4116B /* Drink.swift */,
+				B2E22D002EAC280300F4116B /* History.swift */,
+				B2E22D032EAC280300F4116B /* menu.json */,
+				B2E22CFF2EAC280300F4116B /* Menu.swift */,
+				B2E22D012EAC280300F4116B /* Serving.swift */,
+				B2E22D112EAC285100F4116B /* MenuSection.swift */,
+				B2E22D102EAC285000F4116B /* FileManager-DocumentsDirectory.swift */,
+				B2E22D142EB0088500F4116B /* ConfigurationOption.swift */,
 				B2E22CF62EAC260400F4116B /* Preview Content */,
 			);
 			path = KoolBeanz;
@@ -125,6 +155,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B2E22D0C2EAC280400F4116B /* menu.json in Resources */,
 				B2E22CF82EAC260400F4116B /* Preview Assets.xcassets in Resources */,
 				B2E22CF52EAC260400F4116B /* Assets.xcassets in Resources */,
 			);
@@ -138,7 +169,16 @@
 			buildActionMask = 2147483647;
 			files = (
 				B2E22CF32EAC25FE00F4116B /* ContentView.swift in Sources */,
+				B2E22D152EB0088600F4116B /* ConfigurationOption.swift in Sources */,
 				B2E22CF12EAC25FE00F4116B /* KoolBeanzApp.swift in Sources */,
+				B2E22D0A2EAC280400F4116B /* Serving.swift in Sources */,
+				B2E22D082EAC280400F4116B /* Menu.swift in Sources */,
+				B2E22D0E2EAC280400F4116B /* CustomizeView.swift in Sources */,
+				B2E22D0F2EAC280400F4116B /* MenuView.swift in Sources */,
+				B2E22D122EAC285100F4116B /* FileManager-DocumentsDirectory.swift in Sources */,
+				B2E22D132EAC285100F4116B /* MenuSection.swift in Sources */,
+				B2E22D0B2EAC280400F4116B /* Drink.swift in Sources */,
+				B2E22D092EAC280400F4116B /* History.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
