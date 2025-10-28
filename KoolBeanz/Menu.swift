@@ -6,7 +6,7 @@
 //
 
 import Foundation
-
+// This is a class instead of struct becuase each object created would be an order
 class Menu: ObservableObject, Codable {
     let sections: [MenuSection]
     var milkOptions = [ConfigurationOption.none]

@@ -3,7 +3,7 @@
 //  CoolBeans
 //
 //  Created by Nathaniel Rice on 10/24/25.
-//
+// Shows MENU view to the user
 
 import SwiftUI
 
@@ -11,7 +11,7 @@ struct MenuView: View {
     @EnvironmentObject var menu: Menu
     @Environment(\.dismiss) var dismiss
     @State private var searchText = ""
-
+//    Dont care how many items there are but they should be aleast 150 points wide
     let columns = [
         GridItem(.adaptive(minimum: 150))
     ]
